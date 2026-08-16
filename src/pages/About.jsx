@@ -39,26 +39,26 @@ const About = () => {
     {
       name: 'Ava Chen',
       role: 'Founder & Creative Director',
-      bio: '12 years leading creative teams at agencies and in-house studios. Believes the best work is fast AND beautiful.',
-      avatar: 'https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=professional%20portrait%20asian%20woman%20founder%20creative%20director%20confident%20smile%20studio%20lighting%20headshot&image_size=square'
+      bio: 'Extensive track record leading creative teams at agencies and in-house studios. Believes the best work is fast AND beautiful.',
+      avatar: 'https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=luxury%20corporate%20portrait%20asian%20woman%20creative%20director%2C%20confident%20elegant%20smile%2C%20editorial%20studio%20lighting%2C%20high-end%20fashion%20headshot&image_size=square'
     },
     {
       name: 'Marcus Bennett',
       role: 'Head of Production',
       bio: 'Former wedding photographer turned ops obsessive. Builds our delivery pipelines so nothing ever slips.',
-      avatar: 'https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=professional%20portrait%20black%20man%20head%20of%20production%20friendly%20warm%20smile%20studio%20headshot%20business%20casual&image_size=square'
+      avatar: 'https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=luxury%20business%20portrait%20black%20man%20head%20of%20production%2C%20warm%20professional%20smile%2C%20editorial%20studio%20lighting%2C%20crisp%20details&image_size=square'
     },
     {
       name: 'Priya Raman',
       role: 'Lead Solutions Architect',
       bio: 'Engineer-turned-consultant who has rebuilt ops stacks for 40+ teams. Hates unnecessary meetings.',
-      avatar: 'https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=professional%20portrait%20south%20asian%20woman%20solutions%20architect%20intelligent%20thoughtful%20studio%20headshot&image_size=square'
+      avatar: 'https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=luxury%20business%20portrait%20south%20asian%20woman%20solutions%20architect%2C%20intelligent%20composed%2C%20editorial%20studio%20lighting&image_size=square'
     },
     {
       name: 'Jordan Silva',
       role: 'Client Experience Lead',
       bio: 'Your first point of contact and the person who makes sure every question gets answered within 2 hours.',
-      avatar: 'https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=professional%20portrait%20latino%20nonbinary%20client%20experience%20lead%20warm%20welcoming%20smile%20studio%20headshot&image_size=square'
+      avatar: 'https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=luxury%20business%20portrait%20latino%20nonbinary%20client%20experience%20lead%2C%20warm%20welcoming%20smile%2C%20editorial%20studio%20lighting&image_size=square'
     }
   ]
 
@@ -80,18 +80,18 @@ const About = () => {
 
               <div className="about-meta mt-10">
                 <div className="about-meta-item">
-                  <strong>2021</strong>
-                  <span>Founded in Brooklyn, NY</span>
+                  <strong>Global</strong>
+                  <span>Service Coverage</span>
                 </div>
                 <div className="about-meta-divider"></div>
                 <div className="about-meta-item">
-                  <strong>42</strong>
-                  <span>Full-time team members</span>
+                  <strong>24/7</strong>
+                  <span>Operations Support</span>
                 </div>
                 <div className="about-meta-divider"></div>
                 <div className="about-meta-item">
-                  <strong>98.6%</strong>
-                  <span>Client repeat / referral rate</span>
+                  <strong>99.9%</strong>
+                  <span>SLA & Delivery Success</span>
                 </div>
               </div>
             </div>
@@ -99,7 +99,7 @@ const About = () => {
             <div className="about-header-visual">
               <div className="about-visual-stack">
                 <img
-                  src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=diverse%20creative%20team%20collaborating%20around%20table%20laptops%20warm%20office%20natural%20light%20professional%20candid%20moment&image_size=landscape_4_3"
+                  src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=premium%20creative%20agency%20collaborating%20in%20a%20sunlit%20modern%20loft%20office%2C%20sophisticated%20architectural%20details%2C%20candid%20professional%20teamwork%2C%20cinematic%20composition&image_size=landscape_4_3"
                   alt="Team collaboration"
                   className="about-main-img"
                 />
@@ -123,9 +123,9 @@ const About = () => {
                 </div>
                 <div className="about-stamp">
                   <div className="stamp-inner">
-                    <span>EST.</span>
-                    <strong>2021</strong>
-                    <span>BKLYN</span>
+                    <span>ALWAYS</span>
+                    <strong>ON</strong>
+                    <span>SYSTEMS</span>
                   </div>
                 </div>
               </div>
@@ -160,7 +160,7 @@ const About = () => {
               <h2 className="section-title">From a frustration to a movement.</h2>
               <div className="story-body">
                 <p>
-                  In 2021, our founder Ava was running a small creative studio, shooting weddings and brand work around New York. Clients loved the imagery — but hated waiting weeks to see it. "Why can't I have the good stuff tonight?" they'd ask.
+                  Our founder Ava was running a creative studio, shooting weddings and brand work. Clients loved the imagery — but hated waiting weeks to see it. "Why can't I have the good stuff tonight?" they'd ask.
                 </p>
                 <p>
                   Around the same time, Marcus — now our Head of Production — was watching a close friend's restaurant struggle with three different booking systems, a shared Gmail inbox, and zero way to know who was supposed to do what on a Friday night service.
@@ -169,7 +169,7 @@ const About = () => {
                   They started asking a simple question: <strong>what if one team could handle both the "once-in-a-lifetime" moments and the "every-single-day" operations with the same level of speed, taste, and reliability?</strong>
                 </p>
                 <p>
-                  AccurateInstant was the answer. We've grown into a 42-person team covering creative services and business operations across the US and EU — but the founding promise is exactly the same: <em>your important moment or business need, handled quickly, professionally, beautifully.</em>
+                  AccurateInstant was the answer. We've grown into a dedicated team covering creative services and business operations across the US and EU — but the founding promise is exactly the same: <em>your important moment or business need, handled quickly, professionally, beautifully.</em>
                 </p>
               </div>
             </div>
@@ -284,7 +284,7 @@ const About = () => {
 
           <div className="team-note text-center mt-12">
             <p>
-              Plus 38 more — creators, editors, workflow consultants, and implementation specialists — every one of them vetted, trained, and insured.
+              Plus a global network of creators, editors, workflow consultants, and implementation specialists — every one of them vetted, trained, and insured.
             </p>
           </div>
         </div>

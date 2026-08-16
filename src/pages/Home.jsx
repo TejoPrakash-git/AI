@@ -47,8 +47,8 @@ const Home = () => {
               </div>
               <div className="stat-divider"></div>
               <div className="stat">
-                <div className="stat-number">500<span style={{ color: 'var(--blue-500)' }}>+</span></div>
-                <div className="stat-label">Events covered</div>
+                <div className="stat-number">Live<span style={{ color: 'var(--blue-500)' }}></span></div>
+                <div className="stat-label">Photo Gallery</div>
               </div>
             </div>
           </div>
@@ -65,7 +65,7 @@ const Home = () => {
                 </div>
                 <div className="preview-image-wrap">
                   <img
-                    src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=elegant%20wedding%20reception%20at%20golden%20hour%2C%20candid%20moment%20bride%20and%20groom%20first%20dance%2C%20warm%20candlelight%2C%20professional%20photography%2C%20cinematic%20composition&image_size=landscape_4_3"
+                    src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=ultra-luxury%20wedding%20reception%2C%20couple%27s%20first%20dance%20under%20a%20canopy%20of%20twinkling%20fairy%20lights%20and%20crystal%20chandeliers%2C%20golden%20hour%20warmth%2C%20cinematic%20depth%20of%20field%2C%20high-fashion%20editorial%20photography&image_size=landscape_4_3"
                     alt="Live event preview"
                     className="preview-image"
                   />
@@ -102,10 +102,10 @@ const Home = () => {
                   <span className="gallery-count">47 / 128 uploaded</span>
                 </div>
                 <div className="gallery-grid">
-                  <img src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=bridesmaids%20laughing%20candid%20wedding%20photography%20natural%20light&image_size=square" alt="Gallery 1" />
-                  <img src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=wedding%20rings%20on%20floral%20bouquet%20detail%20shot%20soft%20focus&image_size=square" alt="Gallery 2" />
-                  <img src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=groom%20emotional%20tears%20wedding%20ceremony%20black%20and%20white&image_size=square" alt="Gallery 3" />
-                  <img src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=confetti%20exit%20wedding%20couple%20celebration%20outdoor&image_size=square" alt="Gallery 4" />
+                  <img src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=editorial%20bridal%20party%20portrait%2C%20bridesmaids%20laughing%20candidly%20in%20elegant%20champagne%20satin%20dresses%2C%20soft%20natural%20window%20light%2C%20luxurious%20modern%20estate%20setting&image_size=square" alt="Gallery 1" />
+                  <img src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=macro%20photography%20of%20luxury%20diamond%20wedding%20bands%20resting%20on%20a%20delicate%20white%20peony%20and%20orchid%20bouquet%2C%20soft%20morning%20sunlight%2C%20exquisite%20details%2C%20high-end%20editorial&image_size=square" alt="Gallery 2" />
+                  <img src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=candid%20black%20and%20white%20close-up%20of%20a%20groom%27s%20emotional%20expression%20during%20wedding%20vows%2C%20cinematic%20lighting%2C%20raw%20human%20emotion%2C%20shallow%20depth%20of%20field&image_size=square" alt="Gallery 3" />
+                  <img src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=spectacular%20wedding%20couple%20exit%20with%20guests%20throwing%20biodegradable%20gold%20confetti%2C%20joyful%20expressions%2C%20outdoor%20historic%20villa%20backdrop%2C%20bright%20cinematic%20lighting%2C%20dynamic%20capture&image_size=square" alt="Gallery 4" />
                 </div>
                 <div className="gallery-progress">
                   <div className="gallery-progress-fill"></div>
@@ -176,7 +176,7 @@ const Home = () => {
                 </div>
                 <div className="service-card-visual">
                   <img
-                    src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=candid%20birthday%20celebration%20confetti%20friends%20laughing%20warm%20golden%20hour%20professional%20event%20photography%20vibrant&image_size=portrait_4_3"
+                    src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=high-end%20celebration%20party%20group%20shot%2C%20guests%20cheering%20with%20sparkling%20champagne%2C%20warm%20ambient%20lighting%2C%20luxury%20modern%20event%20design%2C%20candid%20laughter%2C%20high-fashion%20editorial&image_size=portrait_4_3"
                     alt="Creative Services"
                     className="service-card-img"
                   />
@@ -331,7 +331,7 @@ const Home = () => {
                   <div className="phone-screen">
                     <div className="reel-preview">
                       <img
-                        src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=vertical%20reel%20style%20wedding%20couple%20first%20kiss%20romantic%20sunset%20backlight%20cinematic&image_size=portrait_4_3"
+                        src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=luxury%20wedding%20portrait%2C%20cinematic%20vertical%20shot%2C%20bride%20and%20groom%20embracing%20at%20sunset%2C%20dramatic%20backlighting%2C%20warm%20golden%20glow%2C%20premium%20editorial%20aesthetic&image_size=portrait_4_3"
                         alt="Reel preview"
                         className="reel-img"
                       />
